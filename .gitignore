@@ -1,0 +1,22 @@
+# Fichiers objets et exécutables
+*.o
+*.a
+*.so
+*.exe
+sokoban
+
+# Fichiers de compilation
+*.out
+*.dSYM/
+
+# Éditeurs et IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fichiers temporaires
+*.tmp
+*.log
